@@ -109,10 +109,9 @@ export default function Portfolio() {
       <section className="hero section-wrap">
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-dot" /> MIS · DATA ANALYTICS · BUSINESS INTELLIGENCE</div>
-          <h1>Turning business data into <span>meaningful insights.</span></h1>
+          <h1>I turn business data into <span>decisions that move businesses forward.</span></h1>
           <p className="hero-subtitle">
-            I’m Amit — a Deputy Manager in MIS focused on making business performance
-            easier to understand, measure and act on.
+            Deputy Manager – MIS | Business Intelligence | Data Analytics. I bring business operations, reporting and analytics together to deliver clarity, performance visibility and actionable insights.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <Arrow /></a>
@@ -144,7 +143,7 @@ export default function Portfolio() {
         <div className="section-wrap intro-grid">
           <p className="section-kicker">01 / ABOUT</p>
           <div>
-            <h2>Business context first.<br /><span>Data that drives action.</span></h2>
+            <h2>Beyond Reports.<br /><span>Into Business Impact.</span></h2>
             <p className="body-copy">
               I work at the intersection of MIS, reporting and business analysis.
               My focus is turning operational data into clear reports, useful dashboards
@@ -163,7 +162,7 @@ export default function Portfolio() {
 
       <section className="section-wrap content-section" id="expertise">
         <div className="section-heading">
-          <div><p className="section-kicker">02 / EXPERTISE</p><h2>What I bring <span>to the table.</span></h2></div>
+          <div><p className="section-kicker">02 / EXPERTISE</p><h2>The Right Data.<br /><span>The Right Perspective.</span></h2></div>
           <p className="heading-note">A practical mix of reporting discipline, analytical thinking and business understanding.</p>
         </div>
         <div className="skills-grid">
@@ -180,7 +179,7 @@ export default function Portfolio() {
       <section className="experience-section" id="experience">
         <div className="section-wrap content-section">
           <div className="section-heading">
-            <div><p className="section-kicker">03 / EXPERIENCE</p><h2>Where I’ve <span>made an impact.</span></h2></div>
+            <div><p className="section-kicker">03 / EXPERIENCE</p><h2>From Managing Data<br /><span>to Driving Decisions.</span></h2></div>
             <p className="heading-note">Growing through roles that connect data, operations and decision-making.</p>
           </div>
           <div className="timeline">
@@ -201,7 +200,7 @@ export default function Portfolio() {
 
       <section className="section-wrap content-section" id="projects">
         <div className="section-heading">
-          <div><p className="section-kicker">04 / SELECTED WORK</p><h2>Projects with a <span>business purpose.</span></h2></div>
+          <div><p className="section-kicker">04 / SELECTED WORK</p><h2>Built to Solve<br /><span>Real Business Problems.</span></h2></div>
           <p className="heading-note">A selection of reporting, automation and analysis work.</p>
         </div>
         <div className="projects-grid">
@@ -232,7 +231,7 @@ export default function Portfolio() {
       <section className="contact-section section-wrap" id="contact">
         <p className="section-kicker">06 / CONTACT</p>
         <p className="contact-overline">HAVE A ROLE, PROJECT OR IDEA IN MIND?</p>
-        <h2>Let’s make the<br /><span>data work harder.</span></h2>
+        <h2>Let’s Build<br /><span>Something That Matters.</span></h2>
         <a className="contact-email" href="mailto:amitkodshettiwar@gmail.com">amitkodshettiwar@gmail.com <Arrow /></a>
         <div className="contact-links">
           <a href="https://www.linkedin.com/in/amit-k-b661831b3/" target="_blank" rel="noreferrer">LinkedIn <Arrow /></a>
