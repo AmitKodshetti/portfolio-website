@@ -189,6 +189,7 @@ export default function Portfolio() {
                 <div className="timeline-main">
                   <div className="timeline-title-row"><h3>{job.role}</h3>{job.current && <span className="current-pill">CURRENT ROLE</span>}</div>
                   <p className="company-name">{job.company}</p>
+                  {job.current && <div className="promotion-highlight"><span className="promotion-pill">PROMOTED</span><span className="promotion-path">Assistant Manager – MIS <span aria-hidden="true">→</span> Deputy Manager – MIS</span></div>}
                   <p className="job-detail">{job.detail}</p>
                 </div>
                 <p className="job-period">{job.period}</p>
