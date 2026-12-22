@@ -1,0 +1,31 @@
+
+/* Executive portfolio redesign overrides */
+.hero { min-height: 720px; grid-template-columns: 1.12fr .88fr; gap: 64px; }
+.hero-copy { max-width: 760px; }
+.hero h1 { max-width: 760px; font-size: clamp(58px, 7.1vw, 96px); line-height: .94; letter-spacing: -.075em; font-weight: 680; }
+.hero h1 span { color: #8bb5ff; }
+.hero-subtitle { max-width: 590px; font-size: 15px; line-height: 1.9; color: #b4c0d0; }
+.hero-visual { min-height: 480px; border-radius: 4px; background: linear-gradient(145deg, rgba(22,35,53,.96), rgba(8,13,22,.98)); }
+.visual-heading { font-size: clamp(42px, 4.5vw, 59px); letter-spacing: -.07em; }
+.section-heading h2, .intro-grid h2 { font-size: clamp(38px, 4.5vw, 56px); letter-spacing: -.06em; line-height: 1.04; }
+.section-heading { margin-bottom: 55px; }
+.section-kicker { letter-spacing: .2em; }
+.skill-card, .project-card { border-radius: 4px; }
+.project-card { padding: 24px; }
+.project-card h3 { font-size: 19px; line-height: 1.25; }
+.project-card > p { font-size: 11px; line-height: 1.9; }
+.timeline-item { padding: 36px 0; }
+.timeline-main h3 { font-size: 19px; }
+.contact-section h2 { font-size: clamp(64px, 9vw, 112px); line-height: .91; }
+.button-primary { border-radius: 3px; }
+.button-quiet, .header-cta { border-radius: 3px; }
+@media (max-width: 850px) {
+  .hero { grid-template-columns: 1fr; gap: 42px; min-height: auto; }
+  .hero h1 { max-width: 720px; font-size: clamp(54px, 10vw, 82px); }
+}
+@media (max-width: 600px) {
+  .hero { padding-top: 68px; }
+  .hero h1 { font-size: clamp(48px, 13vw, 66px); line-height: .98; }
+  .section-heading h2, .intro-grid h2 { font-size: 38px; }
+  .contact-section h2 { font-size: 60px; }
+}
