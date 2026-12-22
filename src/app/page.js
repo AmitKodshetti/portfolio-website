@@ -52,10 +52,17 @@ const experience = [
   {
     role: "Deputy Manager – MIS",
     company: "Confidence Petroleum India Ltd.",
-    period: "Jan 2026 – Present",
+    period: "Sep 2026 – Present",
     detail:
-      "Driving management reporting, KPI visibility and business-performance analysis. Progressed into the Deputy Manager role from Assistant Manager – MIS.",
+      "Promoted to Deputy Manager, taking on greater responsibility for management reporting, KPI visibility and business-performance analysis.",
     current: true,
+  },
+  {
+    role: "Assistant Manager – MIS",
+    company: "Confidence Petroleum India Ltd.",
+    period: "Jan 2026 – Aug 2026",
+    detail:
+      "Managed MIS reporting and performance tracking, supporting business reviews through accurate reports, KPI monitoring and cross-functional coordination.",
   },
   {
     role: "Pricing Analyst",
