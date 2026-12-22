@@ -29,3 +29,9 @@
   .section-heading h2, .intro-grid h2 { font-size: 38px; }
   .contact-section h2 { font-size: 60px; }
 }
+
+/* Make the internal promotion unmistakable in the experience timeline */
+.promotion-highlight { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 12px 0 8px; }
+.promotion-pill { display: inline-flex; align-items: center; padding: 5px 9px; border: 1px solid rgba(139,181,255,.55); color: #a9c8ff; font-size: 9px; font-weight: 700; letter-spacing: .16em; }
+.promotion-path { color: #dce7f7; font-size: 12px; letter-spacing: .01em; }
+.promotion-path span { color: #8bb5ff; padding: 0 5px; }
